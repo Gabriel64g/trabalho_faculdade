@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus eventos | UniEventos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>UniEventos</strong></a>
+    <nav><ul>
+      <li><a href="dashboard.html">Painel</a></li>
+      <li><a href="meus-eventos.html">Meus eventos</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="login.html">Sair</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>Meus eventos</h1>
+    <section>
+      <h2 id="titulo-form">Novo evento</h2>
+      <form id="form-evento">
+        <input type="hidden" id="evento-id">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" required>
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="3" required></textarea>
+        <label for="categoria">Categoria</label>
+        <select id="categoria" required>
+          <option value="">Selecione</option>
+          <option>Tecnologia</option>
+          <option>Ciência</option>
+          <option>Carreira</option>
+        </select>
+        <label for="data">Data</label>
+        <input type="date" id="data" required>
+        <label for="local">Local</label>
+        <input type="text" id="local" required>
+        <label for="vagas">Vagas</label>
+        <input type="number" id="vagas" min="1" required>
+        <button type="submit">Salvar evento</button>
+        <button type="reset">Limpar</button>
+      </form>
+    </section>
+    <section>
+      <h2>Eventos cadastrados</h2>
+      <table>
+        <thead><tr><th>Título</th><th>Data</th><th>Vagas</th><th>Status</th><th>Ações</th></tr></thead>
+        <tbody id="tabela-eventos">
+          <tr><td>Semana de Tecnologia</td><td>15/12/2026</td><td>40</td><td>Aprovado</td>
+              <td><button type="button">Editar</button> <button type="button">Excluir</button> <button type="button">Ver inscritos</button></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 UniEventos. Projeto Integrador de Programação Web 1.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usuários | UniEventos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>UniEventos</strong></a>
+    <nav><ul>
+      <li><a href="dashboard.html">Painel</a></li>
+      <li><a href="aprovacoes.html">Aprovações</a></li>
+      <li><a href="usuarios.html">Usuários</a></li>
+      <li><a href="relatorios.html">Relatórios</a></li>
+      <li><a href="login.html">Sair</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <div class="topo-pagina">
+      <h1 id="titulo-pagina">Usuários</h1>
+      <button type="button" id="btn-novo-usuario">Novo usuário</button>
+    </div>
+    <section>
+      <table aria-label="Lista de usuários">
+        <thead><tr><th>Nome</th><th>E-mail</th><th>Perfil</th><th>Status</th><th>Ações</th></tr></thead>
+        <tbody id="tabela-usuarios"></tbody>
+      </table>
+    </section>
+
+    <dialog id="dialogo-usuario" aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Novo usuário</h2>
+      <form id="form-usuario">
+        <input type="hidden" id="usuario-id">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Nome completo" required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="nome@uni.edu" required>
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Mínimo 6 caracteres" required>
+        <label for="perfil">Perfil</label>
+        <select id="perfil">
+          <option value="aluno">Aluno</option>
+          <option value="organizador">Organizador</option>
+          <option value="admin">Administrador</option>
+        </select>
+        <label for="status">Status</label>
+        <select id="status">
+          <option value="ativo">Ativo</option>
+          <option value="inativo">Inativo</option>
+        </select>
+        <p id="aviso-proprio-perfil" hidden>Você está editando a sua própria conta: o perfil e o status não podem ser alterados, para o sistema nunca ficar sem administrador.</p>
+        <div class="acoes">
+          <button type="submit">Salvar usuário</button>
+          <button type="button" id="btn-cancelar" class="secundario">Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <footer><p>&copy; 2026 UniEventos. Projeto Integrador de Programação Web 1.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

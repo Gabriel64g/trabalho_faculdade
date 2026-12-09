@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprovações | UniEventos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>UniEventos</strong></a>
+    <nav><ul>
+      <li><a href="dashboard.html">Painel</a></li>
+      <li><a href="aprovacoes.html">Aprovações</a></li>
+      <li><a href="usuarios.html">Usuários</a></li>
+      <li><a href="relatorios.html">Relatórios</a></li>
+      <li><a href="login.html">Sair</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>Aprovações de eventos</h1>
+    <section>
+      <h2>Aguardando decisão</h2>
+      <table>
+        <thead><tr><th>Evento</th><th>Organizador</th><th>Data</th><th>Descrição</th><th>Ações</th></tr></thead>
+        <tbody id="tabela-aprovacoes"></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Já avaliados</h2>
+      <table>
+        <thead><tr><th>Evento</th><th>Organizador</th><th>Data</th><th>Decisão</th><th>Descrição</th><th>Ações</th></tr></thead>
+        <tbody id="tabela-historico"></tbody>
+      </table>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 UniEventos. Projeto Integrador de Programação Web 1.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
